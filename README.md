@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "AI will not replace humans, but humans who use AI will replace humans who don't."
+> "The only way to do great work is to love what you do."
 >
-> *— Unknown*
+> *— Steve Jobs*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 01, 2026 at 14:24:33*
+📅 *Last updated: December 02, 2026 at 20:12:47*
 <!-- LAST_UPDATED_END -->
 
 </div>
