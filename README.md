@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "The only way to do great work is to love what you do."
+> "Simplicity is the ultimate sophistication."
 >
-> *— Steve Jobs*
+> *— Leonardo da Vinci*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 04, 2026 at 13:01:18*
+📅 *Last updated: December 05, 2026 at 06:08:24*
 <!-- LAST_UPDATED_END -->
 
 </div>
