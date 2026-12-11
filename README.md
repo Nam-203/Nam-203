@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "First, solve the problem. Then, write the code."
+> "Talk is cheap. Show me the code."
 >
-> *— John Johnson*
+> *— Linus Torvalds*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 10, 2026 at 13:06:32*
+📅 *Last updated: December 11, 2026 at 13:46:59*
 <!-- LAST_UPDATED_END -->
 
 </div>
