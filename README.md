@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "Talk is cheap. Show me the code."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
-> *— Linus Torvalds*
+> *— Steve Jobs*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 11, 2026 at 13:46:59*
+📅 *Last updated: December 12, 2026 at 13:44:57*
 <!-- LAST_UPDATED_END -->
 
 </div>
