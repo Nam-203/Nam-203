@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "The only way to do great work is to love what you do."
+> "Talk is cheap. Show me the code."
 >
-> *— Steve Jobs*
+> *— Linus Torvalds*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 14, 2026 at 12:33:48*
+📅 *Last updated: December 15, 2026 at 18:25:33*
 <!-- LAST_UPDATED_END -->
 
 </div>
