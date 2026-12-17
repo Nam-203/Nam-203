@@ -349,7 +349,7 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "The only way to do great work is to love what you do."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
 > *— Steve Jobs*
 <!-- DYNAMIC_QUOTE_END -->
@@ -357,7 +357,7 @@ A collection of AI prototypes focused on:
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 16, 2026 at 11:03:06*
+📅 *Last updated: December 17, 2026 at 04:43:58*
 <!-- LAST_UPDATED_END -->
 
 </div>
