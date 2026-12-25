@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "Software is a great combination between artistry and engineering."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
-> *— Bill Gates*
+> *— Steve Jobs*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 24, 2026 at 04:57:39*
+📅 *Last updated: December 25, 2026 at 04:44:16*
 <!-- LAST_UPDATED_END -->
 
 </div>
