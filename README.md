@@ -349,15 +349,15 @@ A collection of AI prototypes focused on:
 <div align="center">
 
 <!-- DYNAMIC_QUOTE_START -->
-> "Make it simple, but significant."
+> "Simplicity is the ultimate sophistication."
 >
-> *— Don Draper*
+> *— Leonardo da Vinci*
 <!-- DYNAMIC_QUOTE_END -->
 
 <br/>
 
 <!-- LAST_UPDATED_START -->
-📅 *Last updated: December 27, 2026 at 04:27:37*
+📅 *Last updated: December 28, 2026 at 04:53:16*
 <!-- LAST_UPDATED_END -->
 
 </div>
